@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     tools {
-        jdk 'JDK 21'
+        jdk 'JDK 25'
         maven "Maven"   // Your Maven configuration
         nodejs "NodeJS" // Your NodeJS configuration
     }
