@@ -20,7 +20,7 @@ A modern web application for creating and managing fair cleaning rosters in shar
 ### Tech Stack
 
 **Backend:**
-- Java 21
+- Java 25
 - Spring Boot 4.0.0
 - PostgreSQL
 - JWT (JSON Web Tokens)
@@ -69,7 +69,7 @@ rosterLoop/
 
 ### Prerequisites
 
-- Java 21+
+- Java 25+
 - Node.js 16+
 - PostgreSQL 12+
 - npm or yarn

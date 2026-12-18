@@ -1,6 +1,6 @@
 # --- Production Stage ---
 # Expects the JAR to be pre-built (e.g., by Jenkins: mvn clean package -DskipTests)
-FROM eclipse-temurin:21-jre-alpine
+FROM eclipse-temurin:25-jre-alpine
 WORKDIR /app
 
 COPY target/*.jar app.jar
